@@ -1,0 +1,3 @@
+# GitHub Pages builds this plain HTML site with Jekyll, which skips dot-folders; publish /.well-known (security.txt).
+include:
+  - .well-known
